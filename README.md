@@ -16,6 +16,10 @@
 
 <br>
 
+## 🔒 Security
+
+- **[Immunity Agent](https://github.com/PrismorSec/immunity-agent)** - Security-focused AI agent runtime for scanning prompt injection, MCP risks, unsafe package installs, and dangerous agent actions before execution.
+
 # Table of Contents
 
 I. TODO
